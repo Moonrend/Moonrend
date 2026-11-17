@@ -5,6 +5,7 @@
 
 export const siteConfig = {
   company: "Moonrend",
+  fullcompanyname: "Moonrend LLC",
   product: "Zakura",
   domain: "moonrend.com",
   url: "https://moonrend.com",

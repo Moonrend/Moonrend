@@ -62,7 +62,7 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
 
       <div className="container-site pb-10">
         <p className="font-mono text-[12px] text-faint">
-          Copyright © {new Date().getFullYear()} {siteConfig.company}
+          Copyright © {new Date().getFullYear()} {siteConfig.fullcompanyname}
         </p>
       </div>
     </footer>
