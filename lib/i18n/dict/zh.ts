@@ -2,7 +2,7 @@ export const zh = {
   meta: {
     title: "Moonrend — Zakura",
     description:
-      "Zakura：为 Agent 编排隔离的运行环境，并把 MCP 工具收敛到一个网关之后。AGPL-3.0 开源。",
+      "Zakura 为 Agent 提供独立的运行空间和统一的 MCP 网关。AGPL-3.0 开源。",
     ogAlt: "Moonrend — Zakura",
   },
 
@@ -33,29 +33,29 @@ export const zh = {
     eyebrow: "能力",
     title: "Agent 需要的不只是模型",
     items: {
-      gateway: { title: "统一 MCP 网关", body: "工具在网关注册，Agent 只看到一个入口。", meta: "mcps/*" },
-      runner: { title: "隔离的 Runner 工作区", body: "容器化 workspace，真实 shell，用完即弃。", meta: "apps/runner" },
-      collab: { title: "多 Agent 协同", body: "共享同一份任务上下文与工具集。", meta: "packages/core" },
-      memory: { title: "持久化与向量检索", body: "默认 PGlite，生产用 Postgres + pgvector。", meta: "pgvector" },
-      network: { title: "私有网络", body: "Runner 经 tailnet 接入，不暴露公网。", meta: "Headscale" },
-      editions: { title: "两种形态", body: "开源版单租户，SaaS 版多租户。", meta: "oss / saas" },
+      gateway: { title: "统一 MCP 网关", body: "所有 Agent 共用一个入口。", meta: "mcps/*" },
+      runner: { title: "隔离的 Runner 工作区", body: "每个任务都有独立容器和真实 shell。", meta: "apps/runner" },
+      collab: { title: "多 Agent 协同", body: "多个 Agent 共用一份上下文和工具。", meta: "packages/core" },
+      memory: { title: "持久化与向量检索", body: "支持 PGlite 和 Postgres。", meta: "pgvector" },
+      network: { title: "私有网络", body: "Runner 接入你的私有网络。", meta: "Headscale" },
+      editions: { title: "两种形态", body: "支持单租户和多租户。", meta: "oss / saas" },
     },
   },
 
   editions: {
     eyebrow: "部署",
-    title: "托管，或者自己来",
+    title: "两种部署方式",
     hosted: {
       name: "托管版",
       tag: "预览中",
-      price: "Preview",
-      priceNote: "公开预览期免费",
+      price: "免费",
+      priceNote: "公开预览期",
       cta: "开始使用",
       features: [
-        "自助注册与成员邀请",
-        "多租户与超管后台",
-        "ZeroCat OAuth 登录",
-        "托管数据库与 Runner",
+        "打开浏览器就能用",
+        "邀请成员加入团队",
+        "用 ZeroCat 账号登录",
+        "服务器和数据库由我们托管",
       ],
     },
     selfHosted: {
@@ -65,17 +65,17 @@ export const zh = {
       priceNote: "开源",
       cta: "部署文档",
       features: [
-        "单账户，通过 /setup 安装",
-        "隐式唯一 Default 租户",
-        "内嵌 PGlite 或自带 Postgres",
-        "自托管 Headscale 与 Runner",
+        "代码和数据都留在本地",
+        "全程本地安装",
+        "使用自托管的数据库",
+        "Runner 运行在私有网络中",
       ],
     },
   },
 
   quickstart: {
     eyebrow: "上手",
-    title: "几分钟内跑起来",
+    title: "几分钟就能跑起来",
     tabs: { docker: "Docker Compose", pnpm: "本地开发" },
     docsCta: "部署文档",
     copy: "复制",
@@ -105,8 +105,8 @@ export const zh = {
     subtitle: "最新文章与更新",
     minRead: "分钟",
     backToBlog: "返回博客",
-    empty: "还没有文章。",
-    emptyTag: "该分类下暂无文章。",
+    empty: "暂时还没有文章。",
+    emptyTag: "这个分类还没有文章。",
     all: "全部",
     allPosts: "全部文章",
     relatedPosts: "继续阅读",
@@ -119,7 +119,7 @@ export const zh = {
 
   pricing: {
     title: "定价",
-    subtitle: "开源版免费。托管版公开预览期免费。",
+    subtitle: "开源版永久免费。托管版在预览期免费。",
   },
 
   about: {
@@ -128,7 +128,7 @@ export const zh = {
   },
 
   notFound: {
-    title: "页面不存在",
+    title: "这个页面找不到了",
     cta: "回到首页",
   },
 

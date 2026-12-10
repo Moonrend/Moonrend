@@ -1,3 +1,3 @@
-Moonrend 做的是 **Zakura**：给 Agent 用的运行环境，以及把 MCP 工具收敛到一处的统一网关。
+Moonrend 做的是 **Zakura**：给 Agent 用的独立运行空间和 MCP 网关。
 
-我们期望着一个更好的未来。
+MCP 工具只需接一次。我们希望 Agent 把时间花在协作上。

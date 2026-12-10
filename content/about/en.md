@@ -1,3 +1,3 @@
-Moonrend is for **Zakura**: runtime environments for agents, and a unified gateway that puts MCP tools behind one endpoint.
+Moonrend builds **Zakura**: isolated runtime environments for agents and a gateway for MCP tools.
 
-We are looking forward to a better future.
+MCP tools connect once. We want agents to spend their time collaborating.

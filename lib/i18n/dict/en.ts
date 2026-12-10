@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "Moonrend — Zakura",
     description:
-      "Zakura: isolated runtime environments for agents, with every MCP tool behind one gateway. Open source under AGPL-3.0.",
+      "Zakura gives agents isolated runtime environments and a unified MCP gateway. Open source under AGPL-3.0.",
     ogAlt: "Moonrend — Zakura",
   },
 
@@ -34,29 +34,29 @@ export const en: Dictionary = {
     eyebrow: "Capabilities",
     title: "An agent needs more than a model",
     items: {
-      gateway: { title: "Unified MCP gateway", body: "Tools register on the gateway; agents see one endpoint.", meta: "mcps/*" },
-      runner: { title: "Isolated runner workspaces", body: "Containerized workspaces, a real shell, discarded after the task.", meta: "apps/runner" },
-      collab: { title: "Multi-agent collaboration", body: "One shared task context and toolset.", meta: "packages/core" },
-      memory: { title: "Persistence and vector search", body: "PGlite by default, Postgres + pgvector in production.", meta: "pgvector" },
-      network: { title: "Private networking", body: "Runners join over a tailnet and need no public address.", meta: "Headscale" },
-      editions: { title: "Two shapes", body: "Single-tenant open source, or multi-tenant SaaS.", meta: "oss / saas" },
+      gateway: { title: "Unified MCP gateway", body: "Every agent uses one endpoint.", meta: "mcps/*" },
+      runner: { title: "Isolated runner workspaces", body: "Every task gets its own container and a real shell.", meta: "apps/runner" },
+      collab: { title: "Multi-agent collaboration", body: "Agents share one context and toolset.", meta: "packages/core" },
+      memory: { title: "Persistence and vector search", body: "PGlite and Postgres are supported.", meta: "pgvector" },
+      network: { title: "Private networking", body: "Runners join your private network.", meta: "Headscale" },
+      editions: { title: "Two shapes", body: "Single-tenant and multi-tenant deployments are supported.", meta: "oss / saas" },
     },
   },
 
   editions: {
     eyebrow: "Deployment",
-    title: "Hosted, or entirely yours",
+    title: "Two ways to run",
     hosted: {
       name: "Hosted",
       tag: "Preview",
-      price: "preview",
-      priceNote: "Free during public preview",
+      price: "Free",
+      priceNote: "during public preview",
       cta: "Get started",
       features: [
-        "Self-registration and member invites",
-        "Multi-tenancy and admin console",
-        "ZeroCat OAuth sign-in",
-        "Managed database and runners",
+        "Start in your browser.",
+        "Invite your team.",
+        "Sign in with ZeroCat.",
+        "We manage the servers and database.",
       ],
     },
     selfHosted: {
@@ -66,17 +66,17 @@ export const en: Dictionary = {
       priceNote: "Open source",
       cta: "Deployment guide",
       features: [
-        "Single account, installed via /setup",
-        "One implicit Default tenant",
-        "Embedded PGlite, or bring Postgres",
-        "Self-hosted Headscale and runners",
+        "Keep code and data local.",
+        "Full local installation.",
+        "Use your own database.",
+        "Runners run on your private network.",
       ],
     },
   },
 
   quickstart: {
     eyebrow: "Quickstart",
-    title: "Running in a few minutes",
+    title: "Running in minutes",
     tabs: { docker: "Docker Compose", pnpm: "Local development" },
     docsCta: "Deployment guide",
     copy: "Copy",
@@ -106,8 +106,8 @@ export const en: Dictionary = {
     subtitle: "Latest posts and updates",
     minRead: "min",
     backToBlog: "Back to blog",
-    empty: "No posts yet.",
-    emptyTag: "No posts in this category.",
+    empty: "No posts yet. Check back soon.",
+    emptyTag: "Nothing in this category yet.",
     all: "All",
     allPosts: "All posts",
     relatedPosts: "Keep reading",
@@ -120,7 +120,7 @@ export const en: Dictionary = {
 
   pricing: {
     title: "Pricing",
-    subtitle: "Open source is free. The hosted edition is free during public preview.",
+    subtitle: "Open source is always free. Hosted is free during preview.",
   },
 
   about: {
@@ -129,7 +129,7 @@ export const en: Dictionary = {
   },
 
   notFound: {
-    title: "Page not found",
+    title: "We couldn't find that page",
     cta: "Back home",
   },
 

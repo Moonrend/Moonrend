@@ -11,9 +11,9 @@ export const siteConfig = {
   url: "https://moonrend.com",
 
   /** The hosted SaaS. */
-  app: "https://preview.moonrend.com",
+  app: "https://app.moonrend.com",
   /** Register / sign in — the top-right CTA. */
-  login: "https://preview.moonrend.com/login",
+  login: "https://app.moonrend.com/login",
   /** Open-source repository. */
   github: "https://github.com/Moonrend/Zakura",
   githubRepo: "Moonrend/Zakura",
